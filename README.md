@@ -31,8 +31,7 @@ Dari situ lahir tools yang dipakai tim tiap hari, dan akhirnya gua bikin **ONE.B
 |---|---|
 | 📦 **Kerjaan utama** | Mimpin shift 3 Team Leader dan 60-70 operator di SPX Express (bisa sampai 80-90 pas Mega Campaign!) |
 | 🏗️ **Sampingan serius** | Founder **ONE.BuildStudio**: dashboard custom, aplikasi kasir/POS, dan otomasi buat bisnis |
-| 🌱 **Lagi dipelajari** | Makin dalam ke React & Next.js, plus bikin AI agent |
-| 🤝 **Terbuka buat** | Proyek freelance: dashboard, sistem internal, landing page, otomasi |
+| 🤝 **Terbuka untuk** | Proyek freelance: dashboard, sistem internal, landing page, otomasi |
 
 ---
 
