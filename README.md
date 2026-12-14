@@ -13,15 +13,15 @@
 
 ---
 
-## 🧑‍💻 Siapa gua?
+## 🧑‍💻 Siapa saya?
 
-Gua **Shift Lead di sortation center** yang kebetulan *ngoding*.
+Saya **Shift Lead di sortation center** yang kebetulan *ngoding*.
 
-Bertahun-tahun ngurusin operasional DC bikin gua sadar satu hal: banyak masalah gudang yang gak kejawab sama spreadsheet dan grup WhatsApp. Daripada nunggu orang lain bikinin solusinya, **gua bikin sendiri**. 🔧
+Bertahun-tahun ngurusin operasional DC bikin saya sadar satu hal: banyak masalah gudang yang gak kejawab sama spreadsheet dan grup WhatsApp. Daripada nunggu orang lain bikinin solusinya, **saya bikin sendiri**. 🔧
 
-Dari situ lahir tools yang dipakai tim tiap hari, dan akhirnya gua bikin **ONE.BuildStudio** buat bantu bisnis lain yang ngalamin "kekacauan operasional" yang sama.
+Dari situ lahir tools yang dipakai tim tiap hari, dan akhirnya saya bikin **ONE.BuildStudio** buat bantu bisnis lain yang ngalamin "kekacauan operasional" yang sama.
 
-> 💬 *"Gua gak cuma bikin software buat operasional. Gua pernah hidup di operasional itu."*
+> 💬 *"Saya gak cuma bikin software buat operasional. Saya pernah hidup di operasional itu."*
 
 ---
 
@@ -59,7 +59,7 @@ Satu layar buat mantau seluruh operasional DC: inbound, outbound, rest time, inv
 
 ---
 
-## 🛠️ Senjata gua
+## 🛠️ Tech Stack :
 
 **Frontend**
 
@@ -94,7 +94,7 @@ Satu layar buat mantau seluruh operasional DC: inbound, outbound, rest time, inv
 
 ---
 
-## 🧭 Perjalanan gua
+## 🧭 Perjalanan
 
 <details>
 <summary>🗺️ <b>Klik buat lihat jejak karier dari awal sampai sekarang</b></summary>
