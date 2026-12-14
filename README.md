@@ -137,6 +137,6 @@ Punya bisnis yang masih ngandelin spreadsheet dan WhatsApp buat semuanya? Cerita
 
 <div align="center">
 
-*Terima kasih udah mampir! Kalau ada yang menarik, kasih ⭐ di project gua ya.* 🙌
+*Terima kasih udah mampir! Kalau ada yang menarik, kasih ⭐ di project saya ya.* 🙌
 
 </div>
